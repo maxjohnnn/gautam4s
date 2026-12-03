@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Join Our Telegram Community</title>
+<meta name="description" content="Join our Telegram community for latest updates and information.">
+
+<!-- META PIXEL CODE: Paste your Pixel code here -->
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(135deg,#eaf1ff,#f8f5ff,#e8f4ff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 22px 15px;
+  color: #172554;
+  overflow-x: hidden;
+}
+
+.bg {
+  position: fixed;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  filter: blur(90px);
+  opacity: .4;
+  z-index: -1;
+}
+
+.bg1 {
+  background: #7c9cff;
+  top: -100px;
+  left: -100px;
+}
+
+.bg2 {
+  background: #bd8cff;
+  bottom: -100px;
+  right: -100px;
+}
+
+.container {
+  width: 100%;
+  max-width: 440px;
+  background: rgba(255,255,255,.96);
+  border-radius: 25px;
+  padding: 24px;
+  border: 1px solid white;
+  box-shadow: 0 20px 60px rgba(50,70,140,.14);
+  animation: fadeIn .7s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* HEADER */
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .3px;
+}
+
+.brand-logo {
+  width: 43px;
+  height: 43px;
+  border-radius: 12px;
+  object-fit: cover;
+  background: #edf4ff;
+}
+
+.status {
+  background: #e8fff3;
+  color: #129b62;
+  padding: 8px 11px;
+  border-radius: 30px;
+  font-size: 10px;
+  font-weight: bold;
+}
+
+/* HERO */
+
+.hero {
+  background: linear-gradient(135deg,#174bc9,#5968e8,#9654e9);
+  border-radius: 22px;
+  padding: 30px 18px;
+  text-align: center;
+  color: white;
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 25px;
+}
+
+.hero:before {
+  content: "";
+  position: absolute;
+  width: 180px;
+  height: 180px;
+  border: 1px solid rgba(255,255,255,.2);
+  border-radius: 50%;
+  top: -90px;
+  right: -60px;
+}
+
+.hero-logo {
+  width: 105px;
+  height: 105px;
+  object-fit: contain;
+  background: white;
+  border-radius: 25px;
+  padding: 8px;
+  margin-bottom: 18px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.15);
+  position: relative;
+}
+
+.hero h1 {
+  font-size: 25px;
+  line-height: 1.3;
+  margin-bottom: 12px;
+  position: relative;
+}
+
+.hero p {
+  font-size: 13px;
+  color: #e8eaff;
+  line-height: 1.7;
+  position: relative;
+}
+
+/* MAIN CONTENT */
+
+.heading {
+  text-align: center;
+  font-size: 23px;
+  margin-bottom: 10px;
+  font-weight: 800;
+}
+
+.subtitle {
+  text-align: center;
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.7;
+  margin-bottom: 22px;
+}
+
+/* FEATURES */
+
+.features {
+  background: #f4f7ff;
+  border: 1px solid #e6edff;
+  border-radius: 18px;
+  padding: 17px;
+  margin-bottom: 23px;
+}
+
+.feature {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 12px 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.check {
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 11px;
+  color: #2563eb;
+  background: #e0eaff;
+  font-size: 17px;
+}
+
+/* TELEGRAM BUTTON */
+
+.join-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 11px;
+  width: 100%;
+  padding: 18px 12px;
+  background: linear-gradient(100deg,#229ed9,#0878c9);
+  color: white;
+  text-decoration: none;
+  border-radius: 50px;
+  font-size: 15px;
+  font-weight: 800;
+  box-shadow: 0 9px 25px rgba(34,158,217,.28);
+  transition: .25s;
+}
+
+.join-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 13px 28px rgba(34,158,217,.38);
+}
+
+.note {
+  text-align: center;
+  color: #8290a6;
+  font-size: 11px;
+  margin-top: 14px;
+}
+
+/* FOOTER */
+
+.footer {
+  border-top: 1px solid #edf0f7;
+  margin-top: 23px;
+  padding-top: 17px;
+  text-align: center;
+  color: #8993a5;
+  font-size: 11px;
+}
+
+.managed {
+  margin-top: 14px;
+  padding-top: 13px;
+  border-top: 1px solid #edf0f7;
+  line-height: 1.8;
+}
+
+.managed a {
+  display: inline-block;
+  color: #229ed9;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 800;
+  transition: .2s;
+}
+
+.managed a:hover {
+  color: #1457ad;
+}
+
+@media(max-width:380px) {
+  .container {
+    padding: 18px;
+  }
+  .hero h1 {
+    font-size: 22px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="bg bg1"></div>
+<div class="bg bg2"></div>
+
+<main class="container">
+
+  <!-- HEADER -->
+  <header class="header">
+
+    <div class="brand">
+      <img src="logo.png"
+           class="brand-logo"
+           alt="Channel Logo">
+
+      <span>TELEGRAM COMMUNITY</span>
+    </div>
+
+    <div class="status">● ONLINE</div>
+
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+
+    <img src="logo.png"
+         class="hero-logo"
+         alt="Community Logo">
+
+    <h1>WELCOME TO OUR COMMUNITY</h1>
+
+    <p>
+      Connect With Us And Stay Updated
+      With Everything That Matters.
+    </p>
+
+  </section>
+
+  <!-- MAIN CONTENT -->
+  <h2 class="heading">
+    Your Next Step Starts Here!
+  </h2>
+
+  <p class="subtitle">
+    Join our Telegram channel for the latest
+    updates, useful information and community posts.
+  </p>
+
+  <!-- FEATURES -->
+  <section class="features">
+
+    <div class="feature">
+      <div class="check">✓</div>
+      <span>Latest Channel Updates</span>
+    </div>
+
+    <div class="feature">
+      <div class="check">✓</div>
+      <span>Regular Notifications</span>
+    </div>
+
+    <div class="feature">
+      <div class="check">✓</div>
+      <span>Direct Telegram Access</span>
+    </div>
+
+    <div class="feature">
+      <div class="check">✓</div>
+      <span>Free Community Joining</span>
+    </div>
+
+  </section>
+
+  <!-- TELEGRAM JOIN BUTTON -->
+  <a class="join-btn"
+     href="https://t.me/YOUR_CHANNEL"
+     target="_blank"
+     rel="noopener">
+
+    <span style="font-size:20px;">➤</span>
+    JOIN TELEGRAM CHANNEL
+    <span>→</span>
+
+  </a>
+
+  <p class="note">
+    Free to join • Stay connected
+  </p>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+
+    © 2026 All Rights Reserved.
+
+    <div class="managed">
+
+      Ads Managed By
+
+      <br>
+
+      <a href="https://t.me/maxjohn"
+         target="_blank"
+         rel="noopener">
+
+        MAXJOHN AGENCY ↗
+
+      </a>
+
+    </div>
+
+  </footer>
+
+</main>
+
+</body>
+</html>
